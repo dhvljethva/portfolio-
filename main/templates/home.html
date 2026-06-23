@@ -1,0 +1,336 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhaval Jethva | Vynex Media Founder | Digital Creator & Developer</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader-wrapper">
+        <div class="loader-content">
+            <h1 class="loader-text">DHAVAL</h1>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor></div>
+    <div class="cursor-outline" data-cursor></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="myBar"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">DJ.</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#portfolio" class="nav-link">Work</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="menu-btn">
+            <div class="menu-btn-burger"></div>
+        </div>
+    </nav>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/918866649849" class="floating-wa" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="{% static 'videos/showreel.mp4' %}" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content reveal-up">
+            <h1 class="hero-title glitch" data-text="DHAVAL JETHVA">DHAVAL JETHVA</h1>
+            
+            <div class="role-container">
+                <div class="company-badge">
+                    <span class="founder-text">Founder @</span>
+                    <span class="vynex-text">VYNEX MEDIA</span>
+                </div>
+                <span class="role-text">Video Editor • Social Media Manager</span>
+                <span class="role-text accent">AI & Python Developer</span>
+            </div>
+            
+            <div class="typewriter-container">
+                <span class="typewriter-text" id="typewriter"></span><span class="cursor">|</span>
+            </div>
+            
+            <div class="hero-ctas">
+                <a href="#portfolio" class="btn btn-primary magnetic"><span class="btn-text">View My Work</span></a>
+                <a href="#contact" class="btn btn-secondary magnetic"><span class="btn-text">Hire Me</span></a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <p>Scroll</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img-wrapper reveal-left">
+                    <div class="glass-card img-card">
+                        <img src="{% static 'images/profile.png' %}" alt="Dhaval Jethva" class="floating-img">
+                        <div class="glow-effect"></div>
+                    </div>
+                </div>
+                
+                <div class="about-content">
+                    <h2 class="section-title reveal-right">About <span class="outline-text">Me</span></h2>
+                    <div class="glass-card content-card stagger-reveal">
+                        <p class="lead-text">I create digital experiences where creativity meets technology.</p>
+                        <p>Specializing in <strong>Video Editing, Social Media Management, AI, and Python Development</strong>, I help brands and creators transform ideas into impactful digital experiences.</p>
+                        <p>From cinematic visuals and engaging content to intelligent digital solutions, my focus is always on quality, innovation, and measurable results.</p>
+                        <p class="highlight-text">Building Brands. Creating Impact. Engineering The Future.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding dark-bg">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title">My <span class="outline-text">Services</span></h2>
+                <p class="section-subtitle">Delivering premium solutions across creative and technical domains.</p>
+            </div>
+            
+            <div class="services-grid stagger-reveal">
+                <!-- Service 1 -->
+                <div class="service-card glass-card tilt-card">
+                    <div class="card-glow"></div>
+                    <div class="service-icon"><i class="fas fa-film"></i></div>
+                    <h3>Video Editing</h3>
+                    <p>Cinematic videos, reels, motion graphics & professional edits tailored to captivate your audience.</p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card glass-card tilt-card">
+                    <div class="card-glow"></div>
+                    <div class="service-icon"><i class="fas fa-hashtag"></i></div>
+                    <h3>Social Media Management</h3>
+                    <p>Content strategy, branding, growth & audience engagement to scale your digital presence.</p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card glass-card tilt-card">
+                    <div class="card-glow"></div>
+                    <div class="service-icon"><i class="fas fa-robot"></i></div>
+                    <h3>AI Solutions</h3>
+                    <p>Cutting-edge AI automation and smart digital solutions to streamline operations.</p>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="service-card glass-card tilt-card">
+                    <div class="card-glow"></div>
+                    <div class="service-icon"><i class="fab fa-python"></i></div>
+                    <h3>Python Development</h3>
+                    <p>Robust web applications, scalable APIs & custom automation tools built for performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section-padding">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <h2 class="section-title">Selected <span class="outline-text">Work</span></h2>
+                <p class="section-subtitle">A showcase of cinematic edits and digital solutions.</p>
+            </div>
+            
+            <div class="portfolio-masonry stagger-reveal">
+                <!-- Item 1 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-img-container">
+                        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Video Project 1">
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-play play-icon"></i>
+                            <div class="portfolio-info">
+                                <h4>Cinematic Brand Reel</h4>
+                                <span>Video Editing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Item 2 -->
+                <div class="portfolio-item tall">
+                    <div class="portfolio-img-container">
+                        <img src="https://images.unsplash.com/photo-1616469829581-73993eb86b02?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Social Media Campaign">
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-expand play-icon"></i>
+                            <div class="portfolio-info">
+                                <h4>Viral Growth Campaign</h4>
+                                <span>Social Media</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Item 3 -->
+                <div class="portfolio-item">
+                    <div class="portfolio-img-container">
+                        <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Python Application">
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-code play-icon"></i>
+                            <div class="portfolio-info">
+                                <h4>AI Automation Tool</h4>
+                                <span>Python & AI</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="portfolio-item wide">
+                    <div class="portfolio-img-container">
+                        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Commercial Edit">
+                        <div class="portfolio-overlay">
+                            <i class="fas fa-play play-icon"></i>
+                            <div class="portfolio-info">
+                                <h4>Commercial Showreel</h4>
+                                <span>Video Editing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats section-padding dark-bg parallax-section">
+        <div class="container">
+            <div class="stats-grid" id="stats-container">
+                <div class="stat-item glass-card">
+                    <h3 class="stat-number" data-target="2">0</h3><span class="stat-suffix">M+</span>
+                    <p>Total Views</p>
+                </div>
+                <div class="stat-item glass-card">
+                    <h3 class="stat-number" data-target="100">0</h3><span class="stat-suffix">K+</span>
+                    <p>Likes Generated</p>
+                </div>
+                <div class="stat-item glass-card">
+                    <h3 class="stat-number" data-target="50">0</h3><span class="stat-suffix">+</span>
+                    <p>Viral Campaigns</p>
+                </div>
+                <div class="stat-item glass-card">
+                    <h3 class="stat-number" data-target="100">0</h3><span class="stat-suffix">%</span>
+                    <p>Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding dark-bg">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info-container reveal-left">
+                    <h2 class="section-title">Let's <br><span class="outline-text">Work Together</span></h2>
+                    <p class="contact-desc">Ready to elevate your digital presence? Reach out to discuss your next big project.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon glass-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-text">
+                                <span>Email</span>
+                                <a href="mailto:jethvadhaval38390@gmail.com">jethvadhaval38390@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon glass-icon"><i class="fab fa-whatsapp"></i></div>
+                            <div class="contact-text">
+                                <span>WhatsApp</span>
+                                <a href="https://wa.me/918866649849" target="_blank">+91 88666 49849</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/vynex_media1" target="_blank" class="social-icon glass-icon magnetic"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/dhaval-jethva-789695384/" target="_blank" class="social-icon glass-icon magnetic"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:jethvadhaval38390@gmail.com" class="social-icon glass-icon magnetic"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container reveal-right">
+                    <form class="glass-card contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully! (Demo)');">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                            <div class="input-line"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Your Email</label>
+                            <div class="input-line"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" id="subject" required placeholder=" ">
+                            <label for="subject">Subject</label>
+                            <div class="input-line"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" rows="4" required placeholder=" "></textarea>
+                            <label for="message">Your Message</label>
+                            <div class="input-line"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary submit-btn magnetic"><span class="btn-text">Send Message</span> <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">DJ.</div>
+                <p>&copy; 2026 Dhaval Jethva. All rights reserved.</p>
+                <a href="#home" class="scroll-top glass-icon"><i class="fas fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="{% static 'js/main.js' %}"></script>
+</body>
+</html>
